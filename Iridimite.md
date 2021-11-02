@@ -1,4 +1,5 @@
 ![](https://cdn.discordapp.com/attachments/788588674706440233/905229609405128774/unknown.png)
+
 Iridimites are an uncommon cave dwelling arachnid that drop raw ores. They have a variant for each Overworld metal, and can have new variants in other Avian datapacks!
 
 ## Spawning
