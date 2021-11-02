@@ -1,4 +1,3 @@
-[Home Page](https://github.com/Aviworld/bits-and-bobs/wiki)
+* [Home Page](https://github.com/Aviworld/bits-and-bobs/wiki)
 
-***
-[Entities](https://github.com/Aviworld/bits-and-bobs/wiki/Entities)
+* [Entities](https://github.com/Aviworld/bits-and-bobs/wiki/Entities)
