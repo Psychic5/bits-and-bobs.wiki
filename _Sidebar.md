@@ -1,4 +1,7 @@
 * [Home Page](https://github.com/Aviworld/bits-and-bobs/wiki)
 * [Entities](https://github.com/Aviworld/bits-and-bobs/wiki/Entities)
+  * [Iridimite](https://github.com/Aviworld/bits-and-bobs/wiki/Iridimite)
+  * [Wandering Trader Improvements](https://github.com/Aviworld/bits-and-bobs/wiki/Wandering-Trader-Improvements)
 * [Items](https://github.com/Aviworld/bits-and-bobs/wiki/Items)
+  * [Copper Armor](https://github.com/Aviworld/bits-and-bobs/wiki/Copper-Armor)
 * [Blocks](https://github.com/Aviworld/bits-and-bobs/wiki/Blocks)
