@@ -4,6 +4,7 @@
   * [Wandering Trader Improvements](https://github.com/Aviworld/bits-and-bobs/wiki/Wandering-Trader-Improvements)
 * [Items](https://github.com/Aviworld/bits-and-bobs/wiki/Items)
   * [Copper Armor](https://github.com/Aviworld/bits-and-bobs/wiki/Copper-Armor)
+  * [Garlic](https://github.com/Aviworld/bits-and-bobs/wiki/Garlic)
   * [Chorus Pop](https://github.com/Aviworld/bits-and-bobs/wiki/Chorus-Pop)
   * [Lifeform Analyzer](https://github.com/Aviworld/bits-and-bobs/wiki/Lifeform-Analyzer)
 * [Blocks](https://github.com/Aviworld/bits-and-bobs/wiki/Blocks)
