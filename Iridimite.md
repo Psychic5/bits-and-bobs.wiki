@@ -10,3 +10,6 @@ Iridimites are above average in speed, and are _very_ small, and decently strong
 
 ## Drops
 Iridimites drop 2-6 of the ore that corresponds to their tails.
+
+## Trivia
+* A group of Iridimites is called a Chunk. :>
