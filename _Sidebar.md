@@ -4,4 +4,5 @@
   * [Wandering Trader Improvements](https://github.com/Aviworld/bits-and-bobs/wiki/Wandering-Trader-Improvements)
 * [Items](https://github.com/Aviworld/bits-and-bobs/wiki/Items)
   * [Copper Armor](https://github.com/Aviworld/bits-and-bobs/wiki/Copper-Armor)
+  * [Chorus Pop](https://github.com/Aviworld/bits-and-bobs/wiki/Chorus-Pop)
 * [Blocks](https://github.com/Aviworld/bits-and-bobs/wiki/Blocks)
