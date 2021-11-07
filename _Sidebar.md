@@ -9,4 +9,6 @@
 * [[Garlic]]
 * [[Chorus Pop]]
 * [[Lifeform Analyzer]]
-* [[Blocks]]
+
+**Misc**
+* [[Recipe Tweaks]]
